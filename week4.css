@@ -1,0 +1,25 @@
+body {
+background: radial-gradient(circle,rgb(252, 252, 252) 0%, rgb(209, 209, 14) 50%, rgb(192, 186, 7) 100%);
+
+  text-align: center;
+  margin: 0 auto;
+height: 100vh;
+  color: white;
+}
+
+h1 {
+  
+  margin-left: 20px;
+}
+header,body,h1,h2,h3,h4,h5,h6 {font-family: Roboto, sans-serif;}
+a{
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  position: absolute;
+  left: 90vw;
+  top: 5vh;
+}
+a:hover{
+  text-decoration: underline;
+}

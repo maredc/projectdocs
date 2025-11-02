@@ -1,0 +1,93 @@
+
+body {
+  
+background: radial-gradient(circle,rgb(50, 166, 238) 0%, rgb(69, 169, 232) 50%, rgb(16, 121, 226) 100%);
+    font-family: 'Roboto';
+height: 100vh;
+
+}
+
+header{
+    font-size: 200%;
+}
+
+h1 {
+  color: black;
+  margin-left: 20px;
+  text-align: center;
+ grid-column: 2/5;
+ font-size: 400%;
+  
+}
+header,body,h1,h2,h3,h4,h5,h6 {font-family: Arial, Helvetica, sans-serif;}
+
+
+a{
+    text-decoration: none;
+}
+
+.ablue{
+    color: navy;
+    
+    
+}
+.awhite{
+    color: white;
+}
+h4{
+    font-size: 100%;
+    text-align: center;
+    margin-top: 3rem;
+}
+ul{
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    grid-template-rows: repeat(3,1fr);
+    gap:2rem;
+}
+li{
+   padding: 2rem;
+    font-size: 150%;
+    height: 13vh;
+}
+li:hover{
+    transform: scale(1.5);
+    transition-duration: 1s;
+    
+}
+li:nth-child(2){
+    grid-column: 2/3;
+grid-row: 2/3;
+background-color: navy;
+text-align: center;
+
+}
+li:nth-child(3){
+    grid-column: 3/4;
+grid-row: 2/3;
+background-color: white;
+text-align: center;
+}
+li:nth-child(4){
+    grid-column: 4/5;
+grid-row: 2/3;
+background-color: navy;
+text-align: center;}
+
+li:nth-child(5){
+    grid-column: 2/3;
+grid-row: 3/4;
+background-color: white;
+text-align: center;}
+li:nth-child(6){
+    grid-column: 3/4;
+grid-row: 3/4;
+text-align: center;
+background-color: navy;
+}
+li:nth-child(7){grid-column: 4/5;
+grid-row: 3/4;
+text-align: center;
+background-color: white;
+}
